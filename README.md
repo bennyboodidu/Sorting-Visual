@@ -6,6 +6,8 @@ CISC-121 | Queen's University
 
 
 
+
+
 Watch the Project Demonstration
 
 
@@ -89,6 +91,9 @@ For testing, I tested using different value and making sure the program processe
 | Duplicates and negatives 3,-1,3,0 | -1,0,3,3 | Never finished (>= instead of >) | Fixed |
 | 2 numbers and 20 numbers|Accepted | Successful | Pass |
 | Empty input | error message  | Successful | Pass |
+| Letters | error message  | Successful | Pass |
+| Run the program | Print out link  | Printed exit code 0 no link | fixed |
+| open the app in browser | interface appears  | Blank page | fixed |
 
 
 
@@ -104,13 +109,9 @@ I am particularly proud of successfully connecting the brightness slider to the 
 
 Finding and fixing unexpected bugs also helped me become more confident in my programming and problem-solving abilities.
 
-Instructions: Celebrate your achievements and reflect on your personal experience.
+I am most proud about getting an interface out side of the PyCharm app working, before we only worked with like small little assignment's, but this made us make an interactive interface.  It is by far the most complex and most like I don't how to say it but, like proud of letting people see it.  It looks like something that would kind be okay to show to people who don't code and they would appreciate it. 
 
-What are you most proud of achieving?
-What did you particularly enjoy?
-What surprised you during development?
-Did you accomplish something you initially thought would be difficult?
-How has this project helped you grow as a programmer?
+
 About the Developer 
 Ben Aloia
 First year queens student
@@ -119,7 +120,6 @@ first coding project with an interface, as well as being interactive
 
 CISC-121 | Queen's University
 
-Instructions: Replace the placeholders with your own information if you wish. Your photograph and personal profile links are entirely optional.
 
 Acknowledgements
 CISC 121 "Gradio and Huggingface" lecture: the app follows the structure of the QR Code Maker example.
