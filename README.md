@@ -86,13 +86,21 @@ For testing, I tested using different value and making sure the program processe
  Test Cases
 
 | Test Case | Expected Result | Initial Result | Final Status |
+
 | Sort 4, 6 ,5 ,7 | 4, 5, 6, 7 | Successful | Pass |
+
 | Random list compared with pythons sorted() | same result | Successful | Pass |
+
 | Duplicates and negatives 3,-1,3,0 | -1,0,3,3 | Never finished (>= instead of >) | Fixed |
+
 | 2 numbers and 20 numbers|Accepted | Successful | Pass |
+
 | Empty input | error message  | Successful | Pass |
+
 | Letters | error message  | Successful | Pass |
+
 | Run the program | Print out link  | Printed exit code 0 no link | fixed |
+
 | open the app in browser | interface appears  | Blank page | fixed |
 
 
